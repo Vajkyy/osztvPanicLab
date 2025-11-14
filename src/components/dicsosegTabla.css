@@ -1,0 +1,25 @@
+.tabla {
+    width: 100%;
+    background-color: #f4ecd3;
+    border-radius: 15px;
+    padding: 15px;
+    border-collapse: collapse;
+   
+}
+ 
+.tabla th {
+    text-align: left;
+    font-size: 18px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #bba;
+}
+ 
+.tabla td {
+    padding: 10px 0;
+    font-size: 17px;
+    border-bottom: 1px solid #ccc;
+}
+ 
+.tabla tr:last-child td {
+    border-bottom: none;
+}
