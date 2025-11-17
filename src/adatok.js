@@ -1,0 +1,17 @@
+export const kartyaKepek = [
+  "/kepek/amoba1_kek_csikos.jpg",
+  "/kepek/amoba1_kek_pottyos.jpg",
+  "/kepek/amoba1_piros_csikos.jpg",
+  "/kepek/amoba1_piros_pottyos.jpg",
+  "/kepek/amoba2_kek_csikos.jpg",
+  "/kepek/amoba2_kek_pottyos.jpg",
+  "/kepek/amoba2_piros_csikos.jpg",
+  "/kepek/amoba2_piros_pottyos.jpg",
+  "/kepek/indulo_kek.jpg",
+  "/kepek/indulo_piros.jpg",
+  "kepek/indulo_sarga.jpg",
+  "kepek/mutacio_amoba.jpg",
+  "kepek/mutacio_minta.jpg",
+  "kepek/mutacio_szin.jpg",
+  "kepek/racs.jpg",
+];

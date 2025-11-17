@@ -2,6 +2,7 @@ import React from "react";
 import "./dicsosegTabla.css";
 export default function DicsosegTabla() {
   return (
+    
     <table className="tabla">
       <thead>
         <tr>
